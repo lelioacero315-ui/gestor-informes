@@ -7,7 +7,7 @@ Aplicación web (un solo archivo `index.html`) para preparar los informes mensua
 
 **App en línea:** https://lelioacero315-ui.github.io/gestor-informes/
 
-**Versión vigente: v48 · 03/11/2026** — Resultados de la auditoría y antecedentes con la adición (ver [Versión](#versión))
+**Versión vigente: v49 · 07/12/2026** — Informe por fecha y soportes asignados (ver [Versión](#versión))
 
 ---
 
@@ -74,7 +74,7 @@ Todo se guarda **en el navegador del equipo**: los datos de las actividades en l
 5. Esperar 1–2 minutos a que GitHub Pages publique (pestaña **Actions** → en verde ✓).
 6. Abrir la app y pulsar **Ctrl + Shift + R** en Edge para forzar la versión nueva.
 
-Para confirmar que se cargó la versión nueva: mira la etiqueta de versión arriba a la izquierda (ej. **v48 · 03/11/2026**). Si aparece en amarillo «⬆ Hay versión nueva», pulsa **🔄 Actualizar**. También puedes hacer clic derecho → *Ver código fuente*. Debe aparecer `<!-- v48-resultados-auditoria-2026-11-03 -->` cerca del inicio.
+Para confirmar que se cargó la versión nueva: mira la etiqueta de versión arriba a la izquierda (ej. **v49 · 07/12/2026**). Si aparece en amarillo «⬆ Hay versión nueva», pulsa **🔄 Actualizar**. También puedes hacer clic derecho → *Ver código fuente*. Debe aparecer `<!-- v49-informe-por-fecha-2026-12-07 -->` cerca del inicio.
 
 > Si GitHub Pages no está activo: **Settings → Pages → Source: Deploy from a branch → Branch: `main` / `(root)` → Save**.
 
@@ -85,6 +85,12 @@ Para confirmar que se cargó la versión nueva: mira la etiqueta de versión arr
 - Las plantillas (Excel, Word Carta, FO-GD-11) y los logos van incluidos dentro de `index.html`
 
 ## Versión
+
+**v49 (2026-12-07)** — Informe por fecha y soportes asignados
+- En un navegador sin informe configurado, la app fija sola el informe que toca por la fecha (hoy: Informe No. 4, del 04/11 al 03/12/2026, noviembre) en vez del Informe No. 1 de agosto.
+- Ya no se rellenan las actividades con los textos del Informe No. 1; los que la app había puesto sola se quitan.
+- Al cargar un soporte, la app propone sus obligaciones según el tipo de documento (se confirman o cambian en «Asignar»).
+- ✨ Generar avisa en ámbar cuando la actividad no tiene soportes asignados o hay soportes sin ninguna obligación.
 
 **v48 (2026-11-03)** — Resultados de la auditoría de nómina y antecedentes con la adición
 - Los libros de auditoría de nómina aportan sus resultados a las actividades 4, 5 y 6: servidores, devengado, novedades, conformes y por revisar en seguridad social, bases de parafiscales, retención reportada frente a la calculada, deducciones no aplicadas y descuentos sobre el tope (con aviso).
