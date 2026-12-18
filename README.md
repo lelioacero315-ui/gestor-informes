@@ -7,7 +7,7 @@ Aplicación web (un solo archivo `index.html`) para preparar los informes mensua
 
 **App en línea:** https://lelioacero315-ui.github.io/gestor-informes/
 
-**Versión vigente: v53 · 17/12/2026** — Base de afiliación y PASIVOCOL en diciembre (ver [Versión](#versión))
+**Versión vigente: v54 · 17/12/2026** — Compromisos del Acta según el periodo (ver [Versión](#versión))
 
 ---
 
@@ -74,7 +74,7 @@ Todo se guarda **en el navegador del equipo**: los datos de las actividades en l
 5. Esperar 1–2 minutos a que GitHub Pages publique (pestaña **Actions** → en verde ✓).
 6. Abrir la app y pulsar **Ctrl + Shift + R** en Edge para forzar la versión nueva.
 
-Para confirmar que se cargó la versión nueva: mira la etiqueta de versión arriba a la izquierda (ej. **v53 · 17/12/2026**). Si aparece en amarillo «⬆ Hay versión nueva», pulsa **🔄 Actualizar**. También puedes hacer clic derecho → *Ver código fuente*. Debe aparecer `<!-- v53-base-afiliacion-2026-12-17 -->` cerca del inicio.
+Para confirmar que se cargó la versión nueva: mira la etiqueta de versión arriba a la izquierda (ej. **v54 · 17/12/2026**). Si aparece en amarillo «⬆ Hay versión nueva», pulsa **🔄 Actualizar**. También puedes hacer clic derecho → *Ver código fuente*. Debe aparecer `<!-- v54-compromisos-periodo-2026-12-17 -->` cerca del inicio.
 
 > Si GitHub Pages no está activo: **Settings → Pages → Source: Deploy from a branch → Branch: `main` / `(root)` → Save**.
 
@@ -85,6 +85,9 @@ Para confirmar que se cargó la versión nueva: mira la etiqueta de versión arr
 - Las plantillas (Excel, Word Carta, FO-GD-11) y los logos van incluidos dentro de `index.html`
 
 ## Versión
+
+**v54 (2026-12-17)** — Compromisos del Acta según el periodo
+- Si el campo «Compromisos» del Acta está vacío, ya no se repiten los compromisos fijos del Acta No. 1: se arman con lo que queda pendiente en los soportes del periodo (PQRSD con término ampliado o trasladadas sin respuesta de fondo, ciclos de aportes por verificar, afiliaciones por confirmar, diferencias de prima por revisar) y, en el informe final, la entrega de soportes para el cierre del contrato.
 
 **v53 (2026-12-17)** — Base de afiliación y PASIVOCOL en diciembre
 - Lee la base de datos de trabajadores para afiliación (hoja DATOS): número de trabajadores, cargos (en plural), base salarial (IBC) y fecha de inicio de cobertura; la redacción la presenta como afiliación a COMFACASANARE de los trabajadores del proyecto vial de la Secretaría de Infraestructura.
