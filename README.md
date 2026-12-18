@@ -7,7 +7,7 @@ Aplicación web (un solo archivo `index.html`) para preparar los informes mensua
 
 **App en línea:** https://lelioacero315-ui.github.io/gestor-informes/
 
-**Versión vigente: v52 · 17/12/2026** — Informe final (No. 5) (ver [Versión](#versión))
+**Versión vigente: v53 · 17/12/2026** — Base de afiliación y PASIVOCOL en diciembre (ver [Versión](#versión))
 
 ---
 
@@ -74,7 +74,7 @@ Todo se guarda **en el navegador del equipo**: los datos de las actividades en l
 5. Esperar 1–2 minutos a que GitHub Pages publique (pestaña **Actions** → en verde ✓).
 6. Abrir la app y pulsar **Ctrl + Shift + R** en Edge para forzar la versión nueva.
 
-Para confirmar que se cargó la versión nueva: mira la etiqueta de versión arriba a la izquierda (ej. **v52 · 17/12/2026**). Si aparece en amarillo «⬆ Hay versión nueva», pulsa **🔄 Actualizar**. También puedes hacer clic derecho → *Ver código fuente*. Debe aparecer `<!-- v52-informe-final-2026-12-17 -->` cerca del inicio.
+Para confirmar que se cargó la versión nueva: mira la etiqueta de versión arriba a la izquierda (ej. **v53 · 17/12/2026**). Si aparece en amarillo «⬆ Hay versión nueva», pulsa **🔄 Actualizar**. También puedes hacer clic derecho → *Ver código fuente*. Debe aparecer `<!-- v53-base-afiliacion-2026-12-17 -->` cerca del inicio.
 
 > Si GitHub Pages no está activo: **Settings → Pages → Source: Deploy from a branch → Branch: `main` / `(root)` → Save**.
 
@@ -85,6 +85,11 @@ Para confirmar que se cargó la versión nueva: mira la etiqueta de versión arr
 - Las plantillas (Excel, Word Carta, FO-GD-11) y los logos van incluidos dentro de `index.html`
 
 ## Versión
+
+**v53 (2026-12-17)** — Base de afiliación y PASIVOCOL en diciembre
+- Lee la base de datos de trabajadores para afiliación (hoja DATOS): número de trabajadores, cargos (en plural), base salarial (IBC) y fecha de inicio de cobertura; la redacción la presenta como afiliación a COMFACASANARE de los trabajadores del proyecto vial de la Secretaría de Infraestructura.
+- En diciembre, las Actividades 2 y 9 dejan constancia de que PASIVOCOL ya no se alimenta con información y no hubo archivos por cargar.
+- Las etiquetas de la columna ANEXOS empiezan siempre en mayúscula.
 
 **v52 (2026-12-17)** — Informe final (No. 5)
 - Lee circulares (número, fecha, destinatarios y asunto), formularios de afiliación a COMFACASANARE, cruces de aportes a pensión por PQRSD y respuestas recibidas («RP MEMORANDO No. 1035 - MEMO No. 492»).
