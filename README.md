@@ -7,7 +7,7 @@ Aplicación web (un solo archivo `index.html`) para preparar los informes mensua
 
 **App en línea:** https://lelioacero315-ui.github.io/gestor-informes/
 
-**Versión vigente: v50 · 07/12/2026** — Prenómina KACTUS, prima de navidad y aviso de periodo (ver [Versión](#versión))
+**Versión vigente: v51 · 07/12/2026** — Prima de navidad de públicos y oficiales (ver [Versión](#versión))
 
 ---
 
@@ -74,7 +74,7 @@ Todo se guarda **en el navegador del equipo**: los datos de las actividades en l
 5. Esperar 1–2 minutos a que GitHub Pages publique (pestaña **Actions** → en verde ✓).
 6. Abrir la app y pulsar **Ctrl + Shift + R** en Edge para forzar la versión nueva.
 
-Para confirmar que se cargó la versión nueva: mira la etiqueta de versión arriba a la izquierda (ej. **v50 · 07/12/2026**). Si aparece en amarillo «⬆ Hay versión nueva», pulsa **🔄 Actualizar**. También puedes hacer clic derecho → *Ver código fuente*. Debe aparecer `<!-- v50-prenomina-kactus-2026-12-07 -->` cerca del inicio.
+Para confirmar que se cargó la versión nueva: mira la etiqueta de versión arriba a la izquierda (ej. **v51 · 07/12/2026**). Si aparece en amarillo «⬆ Hay versión nueva», pulsa **🔄 Actualizar**. También puedes hacer clic derecho → *Ver código fuente*. Debe aparecer `<!-- v51-prima-navidad-regimenes-2026-12-07 -->` cerca del inicio.
 
 > Si GitHub Pages no está activo: **Settings → Pages → Source: Deploy from a branch → Branch: `main` / `(root)` → Save**.
 
@@ -85,6 +85,10 @@ Para confirmar que se cargó la versión nueva: mira la etiqueta de versión arr
 - Las plantillas (Excel, Word Carta, FO-GD-11) y los logos van incluidos dentro de `index.html`
 
 ## Versión
+
+**v51 (2026-12-07)** — Prima de navidad de públicos y oficiales
+- Lee el libro de prima de navidad con los dos regímenes: oficiales contra el articulado de la convención (cuántos cuadran exacto con KACTUS) y públicos contra el artículo 33 del Decreto 1045 de 1978 (cuántos quedan dentro de la banda), más el hallazgo principal (faltante y retención de más).
+- Los derechos de petición escaneados sin número de PQRSD se reconocen por el nombre del archivo («DERECHO PETICION …»).
 
 **v50 (2026-12-07)** — Prenómina KACTUS, prima de navidad y aviso de periodo
 - Aviso amarillo cuando el informe en curso está en un periodo anterior al que toca por la fecha, con el botón «Usar Informe No. N en este informe» (cambia número y fechas, conserva soportes y textos).
