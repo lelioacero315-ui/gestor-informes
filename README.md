@@ -7,7 +7,7 @@ Aplicación web (un solo archivo `index.html`) para preparar los informes mensua
 
 **App en línea:** https://lelioacero315-ui.github.io/gestor-informes/
 
-**Versión vigente: v54 · 17/12/2026** — Compromisos del Acta según el periodo (ver [Versión](#versión))
+**Versión vigente: v55 · 18/12/2026** — Revisión de retención y documentos .doc en HTML (ver [Versión](#versión))
 
 ---
 
@@ -74,7 +74,7 @@ Todo se guarda **en el navegador del equipo**: los datos de las actividades en l
 5. Esperar 1–2 minutos a que GitHub Pages publique (pestaña **Actions** → en verde ✓).
 6. Abrir la app y pulsar **Ctrl + Shift + R** en Edge para forzar la versión nueva.
 
-Para confirmar que se cargó la versión nueva: mira la etiqueta de versión arriba a la izquierda (ej. **v54 · 17/12/2026**). Si aparece en amarillo «⬆ Hay versión nueva», pulsa **🔄 Actualizar**. También puedes hacer clic derecho → *Ver código fuente*. Debe aparecer `<!-- v54-compromisos-periodo-2026-12-17 -->` cerca del inicio.
+Para confirmar que se cargó la versión nueva: mira la etiqueta de versión arriba a la izquierda (ej. **v55 · 18/12/2026**). Si aparece en amarillo «⬆ Hay versión nueva», pulsa **🔄 Actualizar**. También puedes hacer clic derecho → *Ver código fuente*. Debe aparecer `<!-- v55-retencion-doc-html-2026-12-18 -->` cerca del inicio.
 
 > Si GitHub Pages no está activo: **Settings → Pages → Source: Deploy from a branch → Branch: `main` / `(root)` → Save**.
 
@@ -85,6 +85,11 @@ Para confirmar que se cargó la versión nueva: mira la etiqueta de versión arr
 - Las plantillas (Excel, Word Carta, FO-GD-11) y los logos van incluidos dentro de `index.html`
 
 ## Versión
+
+**v55 (2026-12-18)** — Revisión de retención y documentos .doc en HTML
+- Lee el libro de diferencias de retención en la fuente (mes, régimen, servidores y cada caso con su causa: falta de retención, novedad del mes, deducciones) y la sustentación técnica de la retención de un servidor.
+- Los .doc que en realidad son HTML se leen como texto limpio, con las tablas celda por celda.
+- Avisos y compromisos del Acta por la retención no practicada antes del cierre de la nómina.
 
 **v54 (2026-12-17)** — Compromisos del Acta según el periodo
 - Si el campo «Compromisos» del Acta está vacío, ya no se repiten los compromisos fijos del Acta No. 1: se arman con lo que queda pendiente en los soportes del periodo (PQRSD con término ampliado o trasladadas sin respuesta de fondo, ciclos de aportes por verificar, afiliaciones por confirmar, diferencias de prima por revisar) y, en el informe final, la entrega de soportes para el cierre del contrato.
